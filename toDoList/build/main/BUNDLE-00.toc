@@ -1,0 +1,3 @@
+([('main',
+   '/Users/srinivas/Desktop/code_folders_2/python/toDoList/dist/main',
+   'EXECUTABLE')],)
